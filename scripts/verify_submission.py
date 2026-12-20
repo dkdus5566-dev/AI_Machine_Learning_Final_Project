@@ -56,15 +56,20 @@ for split in ('train','val'):
     np.save(OUT/f'X_{split}_rebuilt.npy',rebuilt)
 
 test_sets=[]
-for name,base,folder,prefix in [('test1','results/final_test','data/test_keypoints_cropped',''),('test2','results/final_test2/test2_20261220_061714_523266','results/final_test2/test2_20261220_061714_523266/keypoints','')]:
-    b=ROOT/base; q=ROOT/folder
-    pm=rows(b/'pose_quality.csv')
-    xx=[]; yy=[]; names=[]
-    for r in pm:
-        stem=Path(r['filename']).stem
-        xx.append(sequence(q/(stem+'.npz'),float(r['fps']),int(r['total_frames'])))
-        yy.append(LABELS.index(stem[0])); names.append(stem)
-    test_sets.append((name,np.asarray(xx),np.asarray(yy),names,b))
+for name,base,x_path,y_path in [
+    ('test1','results/final_test','data/test_dataset/X_test.npy','data/test_dataset/y_test.npy'),
+    ('test2','results/final_test2/test2_20261220_061714_523266',
+     'results/final_test2/test2_20261220_061714_523266/X_test2.npy',
+     'results/final_test2/test2_20261220_061714_523266/y_test2.npy'),
+]:
+    b=ROOT/base
+    xx=np.load(ROOT/x_path,allow_pickle=False)
+    yy=np.load(ROOT/y_path,allow_pickle=False)
+    prediction_rows=rows(b/'test_predictions.csv')
+    names=[Path(r['filename']).stem for r in prediction_rows if r['model']=='mlp']
+    if len(names)!=len(xx) or yy.shape!=(len(xx),):
+        raise ValueError(f"Test array, labels, and saved prediction rows do not align: {name}")
+    test_sets.append((name,xx,yy,names,b))
 
 torch.set_num_threads(1)
 models={}
