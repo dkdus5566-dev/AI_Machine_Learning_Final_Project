@@ -1,0 +1,94 @@
+Started (KST): 2026-12-19T14:14:56.910100+09:00
+Python: C:\Users\User\anaconda3\envs\ai_ml\python.exe
+Script: C:\Users\User\Downloads\AI_ML_UnityProject\AI_ML_Python_Final\final_project\scripts\experiment_time_shift.py
+Output: C:\Users\User\Downloads\AI_ML_UnityProject\AI_ML_Python_Final\final_project\results\experiments\temporal_shift\shift_20261219_141456_910100
+Validation experiment only. Train: (24, 30, 99) Val: (8, 30, 99)
+Environment: {'python': '3.9.25', 'torch': '2.8.0+cpu', 'numpy': '1.26.4', 'platform': 'Windows-10-10.0.26300-SP0', 'device': 'cpu', 'threads': 1, 'labels': {'A': 0, 'B': 1, 'C': 2, 'D': 3}}
+control  01/30 train=0.500 loss=1.366508 val=0.500 loss=1.371345
+control  02/30 train=0.542 loss=1.336414 val=0.500 loss=1.346368
+control  03/30 train=1.000 loss=1.292626 val=0.750 loss=1.309361
+control  04/30 train=1.000 loss=1.226227 val=0.875 loss=1.254884
+control  05/30 train=1.000 loss=1.127054 val=0.875 loss=1.176570
+control  06/30 train=1.000 loss=0.995610 val=1.000 loss=1.064620
+control  07/30 train=1.000 loss=0.863284 val=1.000 loss=0.938970
+control  08/30 train=1.000 loss=0.715036 val=1.000 loss=0.816101
+control  09/30 train=1.000 loss=0.560148 val=1.000 loss=0.678339
+control  10/30 train=1.000 loss=0.392970 val=1.000 loss=0.503908
+control  11/30 train=1.000 loss=0.271065 val=1.000 loss=0.368789
+control  12/30 train=1.000 loss=0.175963 val=1.000 loss=0.267147
+control  13/30 train=1.000 loss=0.122721 val=1.000 loss=0.258082
+control  14/30 train=1.000 loss=0.078657 val=1.000 loss=0.227364
+control  15/30 train=1.000 loss=0.041493 val=1.000 loss=0.135719
+control  16/30 train=1.000 loss=0.027738 val=1.000 loss=0.083236
+control  17/30 train=1.000 loss=0.017583 val=1.000 loss=0.055791
+control  18/30 train=1.000 loss=0.010067 val=1.000 loss=0.041000
+control  19/30 train=1.000 loss=0.008275 val=1.000 loss=0.042869
+control  20/30 train=1.000 loss=0.006590 val=1.000 loss=0.045860
+control  21/30 train=1.000 loss=0.003602 val=1.000 loss=0.036272
+control  22/30 train=1.000 loss=0.002241 val=1.000 loss=0.028814
+control  23/30 train=1.000 loss=0.001719 val=1.000 loss=0.023448
+control  24/30 train=1.000 loss=0.001559 val=1.000 loss=0.020397
+control  25/30 train=1.000 loss=0.001465 val=1.000 loss=0.018723
+control  26/30 train=1.000 loss=0.001325 val=1.000 loss=0.017630
+control  27/30 train=1.000 loss=0.001089 val=1.000 loss=0.017043
+control  28/30 train=1.000 loss=0.000834 val=1.000 loss=0.017030
+control  29/30 train=1.000 loss=0.000649 val=1.000 loss=0.017586
+control  30/30 train=1.000 loss=0.000524 val=1.000 loss=0.018684
+shift    01/30 train=0.417 loss=1.366439 val=0.500 loss=1.371434
+shift    02/30 train=0.500 loss=1.338112 val=0.500 loss=1.349584
+shift    03/30 train=1.000 loss=1.298179 val=0.750 loss=1.312476
+shift    04/30 train=0.917 loss=1.239466 val=0.875 loss=1.263635
+shift    05/30 train=0.917 loss=1.148482 val=0.875 loss=1.192697
+shift    06/30 train=1.000 loss=1.024498 val=1.000 loss=1.087572
+shift    07/30 train=0.958 loss=0.903824 val=1.000 loss=0.964958
+shift    08/30 train=1.000 loss=0.762729 val=1.000 loss=0.840311
+shift    09/30 train=1.000 loss=0.617713 val=1.000 loss=0.737529
+shift    10/30 train=1.000 loss=0.444580 val=1.000 loss=0.566885
+shift    11/30 train=1.000 loss=0.336557 val=1.000 loss=0.429962
+shift    12/30 train=1.000 loss=0.227862 val=1.000 loss=0.324670
+shift    13/30 train=1.000 loss=0.201628 val=0.750 loss=0.439865
+shift    14/30 train=1.000 loss=0.116625 val=1.000 loss=0.236578
+shift    15/30 train=1.000 loss=0.098775 val=1.000 loss=0.161487
+shift    16/30 train=1.000 loss=0.070359 val=1.000 loss=0.112189
+shift    17/30 train=1.000 loss=0.044994 val=1.000 loss=0.076541
+shift    18/30 train=1.000 loss=0.071932 val=0.875 loss=0.205353
+shift    19/30 train=1.000 loss=0.033667 val=1.000 loss=0.125601
+shift    20/30 train=1.000 loss=0.016907 val=1.000 loss=0.055594
+shift    21/30 train=1.000 loss=0.023388 val=1.000 loss=0.057317
+shift    22/30 train=1.000 loss=0.025631 val=1.000 loss=0.066953
+shift    23/30 train=1.000 loss=0.009414 val=1.000 loss=0.034688
+shift    24/30 train=1.000 loss=0.010899 val=1.000 loss=0.055936
+shift    25/30 train=1.000 loss=0.011922 val=1.000 loss=0.080339
+shift    26/30 train=1.000 loss=0.005290 val=1.000 loss=0.032282
+shift    27/30 train=1.000 loss=0.008510 val=1.000 loss=0.021915
+shift    28/30 train=1.000 loss=0.022014 val=1.000 loss=0.045965
+shift    29/30 train=1.000 loss=0.006011 val=1.000 loss=0.020130
+shift    30/30 train=1.000 loss=0.003515 val=1.000 loss=0.052002
+original full          8/8 loss=0.017030 B=2/2 B->C=0 C->B=0
+original shift_minus2  5/8 loss=0.522001 B=1/2 B->C=1 C->B=0
+original shift_plus2   8/8 loss=0.055567 B=2/2 B->C=0 C->B=0
+original shift_minus1  8/8 loss=0.148110 B=2/2 B->C=0 C->B=0
+original shift_plus1   8/8 loss=0.004392 B=2/2 B->C=0 C->B=0
+original mask_start    6/8 loss=0.538564 B=1/2 B->C=1 C->B=0
+original mask_middle   6/8 loss=2.485605 B=2/2 B->C=0 C->B=0
+original mask_end      8/8 loss=0.005868 B=2/2 B->C=0 C->B=0
+control  full          8/8 loss=0.017030 B=2/2 B->C=0 C->B=0
+control  shift_minus2  5/8 loss=0.522000 B=1/2 B->C=1 C->B=0
+control  shift_plus2   8/8 loss=0.055567 B=2/2 B->C=0 C->B=0
+control  shift_minus1  8/8 loss=0.148110 B=2/2 B->C=0 C->B=0
+control  shift_plus1   8/8 loss=0.004392 B=2/2 B->C=0 C->B=0
+control  mask_start    6/8 loss=0.538564 B=1/2 B->C=1 C->B=0
+control  mask_middle   6/8 loss=2.485605 B=2/2 B->C=0 C->B=0
+control  mask_end      8/8 loss=0.005868 B=2/2 B->C=0 C->B=0
+shift    full          8/8 loss=0.020130 B=2/2 B->C=0 C->B=0
+shift    shift_minus2  8/8 loss=0.159317 B=2/2 B->C=0 C->B=0
+shift    shift_plus2   8/8 loss=0.004501 B=2/2 B->C=0 C->B=0
+shift    shift_minus1  8/8 loss=0.065450 B=2/2 B->C=0 C->B=0
+shift    shift_plus1   8/8 loss=0.007084 B=2/2 B->C=0 C->B=0
+shift    mask_start    7/8 loss=0.574898 B=2/2 B->C=0 C->B=0
+shift    mask_middle   6/8 loss=2.211973 B=2/2 B->C=0 C->B=0
+shift    mask_end      8/8 loss=0.002410 B=2/2 B->C=0 C->B=0
+Verified same initialization, batch order, 60 optimizer steps per arm, inputs unchanged.
+Chosen epochs: {'control': 28, 'shift': 29}
+Completed (KST): 2026-12-19T14:14:59.481271+09:00
+Saved to: C:\Users\User\Downloads\AI_ML_UnityProject\AI_ML_Python_Final\final_project\results\experiments\temporal_shift\shift_20261219_141456_910100

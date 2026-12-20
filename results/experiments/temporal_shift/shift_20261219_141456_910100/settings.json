@@ -1,0 +1,52 @@
+{
+  "python": "3.9.25",
+  "torch": "2.8.0+cpu",
+  "numpy": "1.26.4",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "device": "cpu",
+  "threads": 1,
+  "labels": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "selected_by": "max original validation accuracy, then min original validation loss",
+  "model": "TemporalCNN",
+  "parameters": 89540,
+  "train_shape": [
+    24,
+    30,
+    99
+  ],
+  "val_shape": [
+    8,
+    30,
+    99
+  ],
+  "shift_train_only": "one shuffled permutation of -2,0,+2 per training clip per 3 epochs",
+  "padding": "edge replication, no circular wrap, positive = delay",
+  "reference": "original frozen CNN",
+  "control": "matched retraining without augmentation",
+  "checks": "Original val, paired shifts +/-2, exploratory +/-1, previous masks",
+  "caution": "Same 8 videos, dependent transformations. No independent test used.",
+  "test_used": false,
+  "file_sha256": {
+    "data/dataset/X_train.npy": "fb99d0f49a4c6f0dfe16fecd4480cfb8289600ac71dbd5bf93c61914e27b3a14",
+    "data/dataset/y_train.npy": "b794a1805b5f81f695eb458c598edc1bcfd0c0940c02cbcb8346dbd8295078dc",
+    "data/dataset/X_val.npy": "f0fe6ea019aa088d24513d0ecc25d0e5ff345dbdb8f40f426f7a68a441525abe",
+    "data/dataset/y_val.npy": "e63f7fc3ab148579aa190e120376e4170fd73147aa20622586cb55687de6a0e8",
+    "data/dataset/dataset_metadata.csv": "1bc8c79e27099b62b56c6f0e734470b48fc9d5baf2eb9b08c39a0687c245d920",
+    "results/experiments/mlp_vs_cnn/cnn_1d_best.pth": "df0e6a7edc32c1e8365adcd7c3c16e63e54d1367753c0f19c6b81446bae63cab",
+    "scripts/experiment_compare_mlp_cnn.py": "d02cba33c9c45b4fd4e3a381870ea6db21d762a5fa651252e7d1a12611398eaa",
+    "scripts/experiment_phase_sensitivity.py": "39512a538f007cf3579c0ab00e4395f87da15dbabd33cfab1e39777bc2fbff0f",
+    "scripts/p3_train_mlp.py": "439c28781c0432015ac71663b6e967d0bfcf99620f718bad11f35af3e502067f",
+    "scripts/experiment_time_shift.py": "93223fcaf96a65ee596ad92f5f959cc3b35ee17c7de30fd15074d36fe8087030"
+  }
+}

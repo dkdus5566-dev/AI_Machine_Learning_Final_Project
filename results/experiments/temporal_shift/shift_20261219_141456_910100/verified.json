@@ -1,0 +1,16 @@
+{
+  "identical_initial_state_sha256": "46fc6df43443052277018d0aab2a798796b1601906bb887bb75d123e3528137b",
+  "identical_batch_order": true,
+  "steps_each": 60,
+  "unchanged_inputs": true,
+  "exposures_per_clip_each": 30,
+  "best_epoch": {
+    "control": 28,
+    "shift": 29
+  },
+  "checkpoint_sha256": {
+    "original": "df0e6a7edc32c1e8365adcd7c3c16e63e54d1367753c0f19c6b81446bae63cab",
+    "control": "e51589aca92303ad57d2538b33c78bda7af69398f51f68939fdf6fbde9beb3f6",
+    "shift": "41fdbc57f539a5f36be3d4ef741823ddaf68d82d73fc72f588726d4bb37fdfa9"
+  }
+}

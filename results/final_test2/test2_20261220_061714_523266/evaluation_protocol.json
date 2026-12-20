@@ -1,0 +1,55 @@
+{
+  "final_model_selected_before_test": "cnn_shift",
+  "time_kst": "2026-12-20T06:17:19.482631+09:00",
+  "training_run": "shift_20261219_141456_910100",
+  "checkpoint_sha256": {
+    "mlp": "de731f35580bed89282f8fc6649896305e666a3522361f8a7ecf067b99928f98",
+    "cnn_1d": "df0e6a7edc32c1e8365adcd7c3c16e63e54d1367753c0f19c6b81446bae63cab",
+    "cnn_shift": "41fdbc57f539a5f36be3d4ef741823ddaf68d82d73fc72f588726d4bb37fdfa9"
+  },
+  "checkpoints": {
+    "mlp": "results\\experiments\\mlp_vs_cnn\\mlp_best.pth",
+    "cnn_1d": "results\\experiments\\mlp_vs_cnn\\cnn_1d_best.pth",
+    "cnn_shift": "results\\experiments\\temporal_shift\\shift_20261219_141456_910100\\shift_best.pth"
+  },
+  "test_video_hashes": {
+    "A_test2_01.mp4": "7926aa12e096575831b58087afca9d587dd1b35c293c182937f771a8d7000ef4",
+    "A_test2_02.mp4": "da8ffe24a52f2a793bbf4265ee3dee93f6ab947ef40bf725c307c6c9e735b61e",
+    "B_test2_01.mp4": "e4d80c79906ecfee0067e797c91ef7ef0bec86bb802763e2ea2cf8e2d6455944",
+    "B_test2_02.mp4": "c3212da596a4be9f5e1339c10f363d4fbab4c917bcdb31766e56f0d5b1979830",
+    "C_test2_01.mp4": "2c1d55967901099f7fe9f73e463577108ce876dc4af9b446eecd66ca8c20a86c",
+    "C_test2_02.mp4": "8ea14d6cc0330bc81976829dca5dda7dbaee2a45217760f243c9b122d6d73d82",
+    "D_test2_01.mp4": "3607d8f93cd26165b4412227a02dab93698eea9f0be46da476f8f4914acbe1db",
+    "D_test2_02.mp4": "b583fadd0b034c696dd6b566f4d395abb102340ef69cd683c935271af129a771"
+  },
+  "folder": "data\\test2_videos",
+  "crop_box": [
+    400,
+    162,
+    1200,
+    958
+  ],
+  "input_shape": [
+    30,
+    99
+  ],
+  "labels": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "source_size": [
+    1858,
+    1080
+  ],
+  "python": "3.9.25",
+  "torch": "2.8.0+cpu",
+  "opencv": "4.11.0",
+  "numpy": "1.26.4",
+  "mediapipe": "0.10.21",
+  "training": false,
+  "test_augmentation": false,
+  "script_sha256": "950388fdc6217a3bdd7eba1a61884b1c296091042a552875b91c392828449096",
+  "note": "Byte duplicates checked against 40 prior files. Recording independence requires session notes."
+}

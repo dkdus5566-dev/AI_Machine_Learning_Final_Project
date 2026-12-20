@@ -1,0 +1,49 @@
+{
+  "final_model_selected_before_test": "cnn_1d",
+  "final_model_checkpoint": "results\\experiments\\mlp_vs_cnn\\cnn_1d_best.pth",
+  "baseline_checkpoint": "results\\experiments\\mlp_vs_cnn\\mlp_best.pth",
+  "checkpoint_sha256": {
+    "mlp": "de731f35580bed89282f8fc6649896305e666a3522361f8a7ecf067b99928f98",
+    "cnn_1d": "df0e6a7edc32c1e8365adcd7c3c16e63e54d1367753c0f19c6b81446bae63cab"
+  },
+  "crop_box": [
+    400,
+    162,
+    1200,
+    958
+  ],
+  "input_shape": [
+    30,
+    99
+  ],
+  "labels": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "test_videos": [
+    "A_test_01.mp4",
+    "A_test_02.mp4",
+    "B_test_01.mp4",
+    "B_test_02.mp4",
+    "C_test_01.mp4",
+    "C_test_02.mp4",
+    "D_test_01.mp4",
+    "D_test_02.mp4"
+  ],
+  "train_val_unchanged": true,
+  "no_model_training": true,
+  "model_selection_uses_test_results": false,
+  "test_video_hashes": {
+    "A_test_01.mp4": "e4106127a8a3d3c20833c62d4d45dc6d8c96328bd9b7ac70e01535b93517fe1c",
+    "A_test_02.mp4": "24f4c30865d8e3f28033b51ce96a5c1215685232ec223dafd0a00f1573cd9872",
+    "B_test_01.mp4": "224181298329c48e08d15c7911e5f6290083b1613f506ed45a5bc1e5b44b7d06",
+    "B_test_02.mp4": "7aa8e9579f3dd3df471f7032402e44a99cbd7630f4f554539a4e2d779af88b1a",
+    "C_test_01.mp4": "39e3c88a80f6ed7c29dd0cbc44e2c9f5a2a5416638e1c1f37c289e73468d2a94",
+    "C_test_02.mp4": "600ac7ebba81e9a94c845d2c50143ebb280b27428e19c9997e93503d6a1e4827",
+    "D_test_01.mp4": "6fbddd750c1d0d71c424ec0ede85f067cbe30951d3cc66385a7941ff668c2c25",
+    "D_test_02.mp4": "dfd56ae29c830c698b67e1beee71954baecb2c38148bb360158a2bf5f88bb982"
+  },
+  "note": "Hash comparison checks exact duplicate files only; distinct recording sessions must be documented from collection records."
+}

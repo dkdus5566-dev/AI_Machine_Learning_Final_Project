@@ -1,0 +1,3 @@
+﻿model,best_epoch,train_acc,val_acc,val_loss,mean_true_prob,parameter_count
+mlp,30,1.0,1.0,0.029838915914297104,0.971433162689209,388804
+cnn_1d,28,1.0,1.0,0.017029952257871628,0.9835853576660156,89540

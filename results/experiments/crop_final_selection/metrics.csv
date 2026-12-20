@@ -1,0 +1,13 @@
+﻿clip,condition,crop_ltrb_exclusive,frames,detected,pct,max_gap,missing,recovered_vs_tight,lost_vs_tight,shoulders_below_hips,early_detected_0_18,early_median_tilt_deg
+A_train_01,Original_Tight,"(560, 242, 1200, 878)",178,178,100.0,0,none,none,none,none,19,8.0
+A_train_01,Expanded_Left_1,"(448, 186, 1200, 934)",178,178,100.0,0,none,none,none,none,19,6.9
+A_train_01,Expanded_Left_2,"(400, 162, 1200, 958)",178,178,100.0,0,none,none,none,none,19,7.1
+B_train_01,Original_Tight,"(560, 242, 1200, 878)",55,54,98.18,1,36,none,none,none,19,5.6
+B_train_01,Expanded_Left_1,"(448, 186, 1200, 934)",55,54,98.18,1,36,none,none,none,19,5.6
+B_train_01,Expanded_Left_2,"(400, 162, 1200, 958)",55,54,98.18,1,36,none,none,none,19,3.5
+C_train_02,Original_Tight,"(560, 242, 1200, 878)",99,95,95.96,3,"47, 64-66",none,none,none,19,7.5
+C_train_02,Expanded_Left_1,"(448, 186, 1200, 934)",99,96,96.97,1,"47, 65, 67","64, 66",67,66,19,7.4
+C_train_02,Expanded_Left_2,"(400, 162, 1200, 958)",99,94,94.95,2,"47, 50, 64-65, 67",66,"50, 67",66,19,8.9
+C_train_04,Original_Tight,"(560, 242, 1200, 878)",88,88,100.0,0,none,none,none,none,19,8.9
+C_train_04,Expanded_Left_1,"(448, 186, 1200, 934)",88,86,97.73,1,"58, 65",none,"58, 65",59-64,19,8.1
+C_train_04,Expanded_Left_2,"(400, 162, 1200, 958)",88,86,97.73,2,42-43,none,42-43,none,19,8.1

@@ -1,0 +1,3 @@
+﻿model,selected_before_test,n_test,n_correct,test_accuracy,test_loss,mean_true_class_probability,parameter_count
+mlp,0,8,7,0.875,0.2934553921222687,0.8144307732582092,388804
+cnn_1d,1,8,6,0.75,0.7475205063819885,0.7518119812011719,89540

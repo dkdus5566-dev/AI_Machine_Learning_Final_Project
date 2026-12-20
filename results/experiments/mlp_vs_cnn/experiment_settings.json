@@ -1,0 +1,12 @@
+{
+  "data": "data/dataset (cropped, 24 train/8 validation)",
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "selection": "highest validation accuracy, then lowest validation loss",
+  "architecture_note": "Different parameter counts are recorded; this is an architecture comparison, not a parameter-matched study.",
+  "test_used": false
+}
